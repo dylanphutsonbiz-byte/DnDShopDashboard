@@ -1,0 +1,201 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: rgb(255, 210, 112);
+    display: flex;
+    flex-direction: row;
+}
+
+.sideBarHolder {
+    display: flex;
+    position: relative;
+    top: 0;
+    left: 0;
+    height: 100vh;
+}
+
+.sideBar {
+    width: 15vw;
+    height: 100%;
+    background-color: rgb(74, 6, 6);
+}
+
+.closeSideBar {
+    width: 5vw;
+    height: 5vh;
+    margin-top: 1.5vh;
+    position: absolute;
+    left: 100%;
+    z-index: 1;
+    background-color: white;
+    background-image: url("assets/right-left-solid.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+}
+
+.sideBar {
+    transition: width 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sideBar.closed {
+    width: 0;
+}
+
+.closeSideBar {
+    cursor: pointer;
+}
+
+.sideTab{
+    width: 90%;
+    height: 2.5%;
+    margin: 1.5%;
+    display: flex;
+    background-color: wheat;
+    align-items: center;
+    justify-content: center;
+}
+
+.storeFront {
+    flex: 1;
+    height: 100vh;
+    background-color: orangered;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.icon {
+    height: 90%;
+    aspect-ratio: 1;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    border: 5px solid black;
+    border-radius: 50%;
+    background-color: blue;
+    background-size: cover;
+    background-position: center;
+    margin: 10px;
+}
+
+.title{
+    display: flex;
+    width: 75%;
+    height: 70%;
+    background-color: aquamarine;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    font-size: clamp(50px, 12cqw, 24px);
+    overflow: hidden;
+}
+
+.titleSlot {
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    height: 10vh;
+    margin: 1.5vh auto 0;
+    background-color: purple;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.slotOne, .slotTwo, .navButtons {
+    display: flex;
+    gap: 1%;
+    width: 90%;
+    margin: 1vh auto;
+}
+
+.slotOne, .slotTwo { flex: 1; }
+
+.slots {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+    padding: 8px;
+    background-color: rgb(74, 6, 6);
+}
+
+.slots div { background-color: rgb(255, 210, 112); }
+
+.slotTitle { 
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center; 
+    font-size: 30px;
+    font-size: clamp(10px, 12cqw, 24px);
+    overflow: hidden;
+}
+.slotImage { 
+    flex: 4; 
+    display: flex;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+.slotDescription { 
+    flex: 2; 
+    font-size: clamp(10px, 12cqw, 24px);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navButtons {
+    height: 6vh;
+    justify-content: space-between;
+}
+
+.shopButtons {
+    width: 10%;
+    background-color: white;
+    cursor: pointer;
+}
+.navButtons{
+    display: flex;
+    width: 95%;
+    height: 10vh;
+    margin: 5vh auto 0;
+    background-color: purple;
+    flex-direction: row;
+    align-items: center;
+    overflow: hidden;
+}
+
+.shopButtons{
+    width: 7.5vw;
+    height: 7.5vh;
+    margin: 5%;
+    background-color: cadetblue;
+}
+
+#backButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    left: 0px;
+    background-image: url("assets/arrow-left-solid.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#forewardButton {
+    position: absolute;
+    right: 0px;
+    background-image: url("assets/arrow-right-solid.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
